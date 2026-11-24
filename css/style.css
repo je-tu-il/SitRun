@@ -1175,3 +1175,14 @@ input:checked + .slider-round:before {
     width: 100%;
   }
 }
+
+.app-header { gap: .75rem; }
+.sidebar-tabs { gap: .25rem; }
+.sidebar-tabs button { min-height: 44px; }
+.sidebar :where(button, input, select):focus-visible { outline: 2px solid #7bc9f5; outline-offset: 2px; }
+@media (max-width: 900px) {
+  .app-main { min-height: 0; }
+  .sidebar { min-height: 0; }
+  .sidebar-tabs { overflow-x: auto; }
+  .sidebar-tabs button { flex: 1 0 max-content; }
+}
